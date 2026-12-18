@@ -4110,9 +4110,7 @@ const DB_URL = 'https://nsd-cluster-ops-dashboar-923cc-default-rtdb.firebaseio.c
       - Kono line delete korle sei user-er login bondho (se login thakle sathe sathe logout).
       Format:  {email:"x@gmail.com", name:"Naam", role:"owner|admin|user", hash:"64-hex"},          */
 const ACCOUNTS = [
-  // {email:"mdalihossain304@gmail.com", name:"Ali Hossain", role:"owner", hash:"PASTE-HASH-HERE"},
-  {email:"mdalihossain304@gmail.com", name:"Ali Hossain", role:"owner", hash:"8e0d3f15faa6fa23cc15ee4f0486f8649d148dc62d66759b6e785f6768ce8be9"},
-  // {email:"mdalihossain304@gmail.com", name:"Ali Hossain", role:"admin", hash:"PASTE-HASH-HERE"},
+  // Owner-er line ekhane paste korun: {email:"mdalihossain304@gmail.com", name:"Ali Hossain", role:"owner", hash:"PASTE-HASH-HERE"},
 ];
 </script>
 
@@ -5043,7 +5041,7 @@ const ACCOUNTS = [
         // Optional: put the owner Google account email here to make ownership explicit.
         // If left empty, the first Google account that signs in claims ownership once.
         // OWNER_EMAIL ta nsdAuthConfig script-e ache (login system-er config). Ekhane bodlate hobe na.
-        const OWNER_EMAILS = [OWNER_EMAIL, 'mdalihossain304@gmail.com'];
+        const OWNER_EMAILS = [OWNER_EMAIL];
         let dashboardOwnerUid = null;
         let dashboardNotifications = [];
         let dashboardNotificationReadIds = [];
